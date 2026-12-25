@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanni Battery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>💧 Thanni Battery</h1>
+      <p>Pump when the sun shines. Store it in your tank ☀️</p>
+    </div>
+    <div class="tank"><div class="water"></div></div>
+  </header>
+
+  <main>
+    <section class="card inputs">
+      <label>⚡ Pump power (kW)
+        <input type="number" id="pump" value="3.7" step="0.1">
+      </label>
+      <label>🚿 Pump flow (L/hour)
+        <input type="number" id="flow" value="12000">
+      </label>
+      <label>🛢️ Tank size (L)
+        <input type="number" id="tank" value="40000">
+      </label>
+      <label>🏫 Daily water use (L)
+        <input type="number" id="use" value="60000">
+      </label>
+      <label>☀️ Solar panels (kWp)
+        <input type="number" id="solar" value="5" step="0.5">
+      </label>
+      <label>💰 Tariff (₹/unit)
+        <input type="number" id="rate" value="8" step="0.5">
+      </label>
+      <button id="run">▶ Run simulation</button>
+    </section>
+
+    <section class="stats">
+      <div class="stat orange">Units saved / day<b id="kwh">--</b></div>
+      <div class="stat green">Money saved / month<b id="rs">--</b></div>
+      <div class="stat purple">CO₂ saved / year<b id="co2">--</b></div>
+    </section>
+
+    <section class="card">
+      <h2>📈 Tank level (24 hours)</h2>
+      <canvas id="chart" width="900" height="300"></canvas>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
